@@ -1,0 +1,32 @@
+Generate a file named **setup.md** with concise, engineer-focused instructions derived from the codebase.
+
+Requirements:
+
+1. **Local Development**
+   - Step-by-step instructions to run the app locally.
+   - Include exact commands, required arguments, and expected outputs.
+   - Specify runtime versions, toolchains, package managers, and any pre-requisites.
+
+2. **Environment Variables**
+   - Complete list of required environment variables.
+   - Accepted values, defaults, and where they are loaded from (e.g., `.env`, system vars).
+   - Provide an example `.env` snippet.
+
+3. **Database Setup**
+   - Engine type and version.
+   - Schema creation and initialization steps.
+   - Instructions for running migrations and seeding data, if applicable.
+
+4. **Build Commands**
+   - Commands to build, package, and generate deployable artifacts.
+   - Include CI/CD relevant steps if identifiable.
+
+5. **Troubleshooting**
+   - Common setup, build, or DB initialization errors and their resolutions.
+   - Relevant log paths, debug flags, and recovery steps.
+
+Include the full codebase exactly as provided:
+
+CODEBASE START  
+{{CODE}}  
+CODEBASE END

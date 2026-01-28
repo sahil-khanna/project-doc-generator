@@ -1,0 +1,68 @@
+Generate a file named **architecture.md** describing the system architecture.
+
+Content requirements:
+
+1. **High-Level Architecture**
+   - Summarise the architectural style, major subsystems, runtime boundaries, and technology choices.
+   - Derive structure from the codebase where possible.
+
+2. **Component Interactions**
+   - Explain how services/modules call each other.
+   - Identify synchronous vs asynchronous behaviour.
+   - Capture API–DB–external-service relationships.
+
+3. **Data Flow**
+   - Describe how data enters, moves through, and leaves the system.
+   - Include transformations, validations, persistence steps, and outbound calls.
+
+4. **Service Dependencies**
+   - List internal and external dependencies.
+   - Indicate upstream/downstream responsibilities.
+
+5. **Deployment / Runtime View**
+   - Describe deployment topology.
+   - Include containerisation, environment-specific behaviour, scaling boundaries, and runtime integrations.
+
+---
+
+## Diagram 1 — Architecture Diagram
+
+Include a Mermaid diagram using **flowchart TD** showing:
+- Core modules  
+- APIs  
+- Databases  
+- External systems  
+- Connections between them  
+
+Wrap the diagram like this:
+
+\`\`\`mermaid
+flowchart TD
+    %% architecture diagram here
+\`\`\`
+
+---
+
+## Diagram 2 — Sequence Diagram
+
+Include a Mermaid **sequenceDiagram** illustrating request flow across:
+- User or client application  
+- API gateway (if present)  
+- Backend services  
+- Database  
+- External/third-party systems  
+
+Wrap the diagram like this:
+
+\`\`\`mermaid
+sequenceDiagram
+    %% sequence steps here
+\`\`\`
+
+---
+
+Append the codebase exactly as provided:
+
+CODEBASE START  
+{{CODE}}  
+CODEBASE END

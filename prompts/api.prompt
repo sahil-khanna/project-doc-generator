@@ -1,0 +1,34 @@
+Generate a file named **api.md** documenting the full API surface.
+
+Requirements:
+
+1. **Endpoints**
+   - Enumerate all available endpoints discovered in the codebase.
+   - Group them by functional domain or module.
+
+2. **Method & Path**
+   - For each endpoint, specify:
+     - HTTP method
+     - Absolute path
+     - Auth requirements (if identifiable)
+
+3. **Request Bodies**
+   - Document request payload schemas.
+   - Include field types, constraints, and required/optional fields.
+   - Add example JSON bodies.
+
+4. **Response Examples**
+   - Provide sample success responses for each endpoint.
+   - Include status codes and representative JSON.
+   - Show variations if the endpoint behaves differently under different conditions.
+
+5. **Error Codes**
+   - List all error statuses the endpoint may return.
+   - Include message formats and error payloads (if present).
+   - Highlight validation, auth, and server-side error scenarios.
+
+Append the codebase exactly as provided:
+
+CODEBASE START  
+{{CODE}}  
+CODEBASE END

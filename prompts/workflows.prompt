@@ -1,0 +1,27 @@
+Generate a file named **workflow.md** capturing the main workflow of the system.
+
+Content requirements:
+
+1. **High-Level Workflow Description**
+   - Concise explanation of the main flow from user interaction to router operations.
+   - Focus on key steps without excessive detail.
+
+2. **Sequence Diagram**
+   - Use Mermaid syntax with `sequenceDiagram`.
+   - Participants: `User`, `MobileApp`, `BackendAPI`, `GenieACS`, `Router`.
+   - Show request/response flow for a typical operation (e.g., reboot, firmware update, WiFi setting change).
+   - Wrap diagram in triple backticks with `mermaid`.
+
+Example:
+\`\`\`mermaid
+sequenceDiagram
+    %% sequence steps here
+\`\`\`
+
+3. Keep all text minimal and structured.
+
+Append the codebase exactly as provided:
+
+CODEBASE START  
+{{CODE}}  
+CODEBASE END

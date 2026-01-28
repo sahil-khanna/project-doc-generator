@@ -1,0 +1,28 @@
+Generate a file named **overview.md** summarizing the project.
+
+Content requirements:
+
+1. **Project Summary**
+   - Brief description of the project and its goals.
+
+2. **Purpose**
+   - Explain why the project exists and the problems it solves.
+
+3. **Main Modules**
+   - List core modules/components and their responsibilities.
+
+4. **Tech Stack**
+   - Runtime platforms, frameworks, languages, and major libraries.
+
+5. **Dependencies**
+   - Internal and external dependencies (services, databases, APIs, libraries).
+
+6. **High-Level Flow**
+   - Outline the main flow of data and interactions between modules.
+   - Keep it concise and readable, optionally using bullet points or a simple diagram.
+
+Append the codebase exactly as provided:
+
+CODEBASE START  
+{{CODE}}  
+CODEBASE END

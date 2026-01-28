@@ -1,0 +1,5 @@
+.DS_Store
+/generated/**
+project-dump.txt
+**/node_modules
+**/package-lock.json

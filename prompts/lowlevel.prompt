@@ -1,0 +1,30 @@
+Generate a file named **low-level-design.md** with detailed technical insights.
+
+Content requirements:
+
+1. **Function-Level Details**
+   - List key functions/methods with purpose, inputs, outputs, and side effects.
+   - Highlight utility functions and internal helpers.
+
+2. **Important Classes**
+   - Document primary classes, their responsibilities, and relationships.
+   - Include inheritance, interfaces, and design patterns where applicable.
+
+3. **Configs and Environment Variables**
+   - List relevant configuration files, keys, and runtime variables.
+   - Specify default values and runtime impact.
+
+4. **Business Rules**
+   - Describe core domain logic, validations, and workflow rules embedded in the code.
+   - Include conditionals, thresholds, and exceptions.
+
+5. **Code Structure Explanation**
+   - Explain folder/module organization.
+   - Highlight main entry points, packages, and module dependencies.
+   - Note any service boundaries or layered architecture.
+
+Append the codebase exactly as provided:
+
+CODEBASE START  
+{{CODE}}  
+CODEBASE END
